@@ -1,0 +1,5 @@
+cliente:str=str(input('Ingrese el nombre del Cliente: ')) #PEDIMOS NOMBRE DEL CLIENTE
+lackw:float = float(input('Ingrese la lectura actual KW: ')) #PEDIMOS LA LECTURA ACTUAL DE KW
+lankw:float = float(input('Ingrese la lectura anterior KW: ')) #PEDIMOS LA LECTURA ANTERIOR DE KW
+codeS:int = int(input('Ingrese el Código del Suministro: ')) #PEDIMOS EL CODIGO DE SUMINISTRO
+print('---'*3,'RESULTADO','---'*3,f'\nCLIENTE: {cliente}\nCODIGO SUMINISTRO: {codeS} \nLECTURA ACTUAL: {lackw}\nLECTURA ANTERIOR: {lankw}\nCONSUMO: {lackw-lankw}\nIMPORTE (Kw*0.30): {(lackw-lankw)*0.3}',f'\nAlumbrado Publico: {((lackw-lankw)*0.3)*0.1}\nIGV: {((((lackw-lankw)*0.3)*0.1)+((lackw-lankw)*0.3))*0.18}',f'\nTOTAL:  {(((((lackw-lankw)*0.3)*0.1)+((lackw-lankw)*0.3))*0.18) + (((lackw-lankw)*0.3)*0.1) + ((lackw-lankw)*0.3)}')

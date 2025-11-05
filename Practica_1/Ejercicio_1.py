@@ -1,0 +1,12 @@
+monto_s=float(input('Ingrese monto en soles'))
+tipo_cambio=float(input('Ingrese tipo de cambio'))
+print('*'*50)
+print('{:^50}'.format('TICKET DE CAMBIO'))
+print('*'*50)
+print('{:<30} |  S/{:<30}'.format('MONTO EN SOLOES',monto_s))
+print('{:<30} |  S/{:<30}'.format('TIPO DE CAMBIO',tipo_cambio))
+print('*'*50)
+equi=monto_s/tipo_cambio
+print('{:<30} |  S/{:<30.2f}'.format('EQUI. EN DOLARES',equi),'\n','\n')
+print('*'*50)
+print('{:^50}'.format('FIRMA DEL CLIENTE'))

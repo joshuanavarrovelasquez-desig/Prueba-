@@ -1,0 +1,8 @@
+print('\nCOSTO TOTAL A PAGAR POR UN TERRENO EN "Caraveli"  \n') 
+m2=35
+tamaño_terreno= int(input('Ingrese  cuantos m² de terreno desea comparar :  ')) 
+v_terreno=tamaño_terreno*m2
+el_impuesto= v_terreno*0.03
+terreno=v_terreno-el_impuesto
+
+print('\n El precio del terreno a pagar es de S/',terreno,'SOLES')
